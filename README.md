@@ -70,20 +70,6 @@ Languages: English, Russian, Ukrainian, Spanish, Portuguese, Polish, German, Fre
 | `trees.only_upwards` | `true` | never break logs below the cut one |
 | `extra_blocks`, `excluded_blocks` | `[]` | block ids, e.g. `"somemod:ruby_ore"` |
 
-## Building
-
-Run Gradle on JDK 25 (Loom needs it; the 1.21 versions are still built for Java 21):
-
-```
-./gradlew buildAndCollect
-```
-
-Every version's jars land in `build/libs/<mod version>/`. `tools/selftest.sh` runs a self-test on a real server of
-every version (a fake player mines veins and trees and the results are checked), `tools/clientcheck.sh` opens the
-settings screen on every client, and `tools/bench.sh` measures the server tick cost against vanilla
-([docs/performance.md](docs/performance.md)). The code is one source for all versions, with
-[Stonecutter](https://stonecutter.kikugie.dev/) comments where they differ.
-
 ## License
 
 **LGPL-3.0-only** ([LICENSE](LICENSE), with the GPL-3.0 text in [COPYING](licenses/COPYING)), Copyright (c) 2026 Vladeezyy. Forks and modified versions must stay open under the same license and credit the authors. Please download the mod only from the official release pages. Releases up to the license change were published under MIT.
