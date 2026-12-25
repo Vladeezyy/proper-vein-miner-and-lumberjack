@@ -24,7 +24,7 @@ jobs:
         id: props
         run: |
           sed -i '/^org\.gradle\.java\.home=/d' gradle.properties
-          v=25  # Gradle runs on Java 25 (Loom 1.18); the toolchains of the older versions come from foojay
+          v=25  # Gradle runs on Java 25 (Loom 1.19); the toolchains of the older versions come from foojay
           echo "java=$v" >> "$GITHUB_OUTPUT"
 
       - uses: actions/setup-java@v4

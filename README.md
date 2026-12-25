@@ -1,7 +1,7 @@
 # Proper Vein Miner and Lumberjack
 
 Mine a whole ore vein or fell a whole tree by breaking one block, with vanilla **and modded** ores, logs, pickaxes and
-axes. For **Fabric** (and Quilt) and **NeoForge**, Minecraft **1.21 to 26.3**.
+axes. For **Fabric** (and Quilt) and **NeoForge**, Minecraft **1.21 to 26.4.1**.
 
 It does it the proper way: every extra block is broken exactly as if you had mined it yourself.
 
@@ -31,6 +31,7 @@ Sneak to break just one block, or press the key (default `` ` ``) to switch it o
 
 | Minecraft | Fabric / Quilt | NeoForge |
 |---|---|---|
+| 26.4 – 26.4.1 | ✔ | ✔ |
 | 26.3 | ✔ | ✔ |
 | 26.2 | ✔ | ✔ |
 | 26.1 – 26.1.2 | ✔ | ✔ |
